@@ -1,3 +1,14 @@
+https://github.com/bregman-arie/devops-exercises
+
+https://github.com/ramanagali/Interview_Guide
+
+https://github.com/cloudnloud/interview-questions/blob/main/devops/DevOps-Deep-Glance-Again.md
+
+https://github.com/sdmg15/Best-websites-a-programmer-should-visit#for-those-who-want-to-start-a-small-project-but-cant-find-the-ideas
+
+https://github.com/Tikam02/DevOps-Guide/blob/master/Interview/Dev-ops-Interview.md
+
+
 LinkedIn Learning: https://github.com/orgs/LinkedInLearning/repositories
 
 Python 3 in 1 : http://coodict.github.io/python3-in-one-pic/
@@ -15,6 +26,10 @@ https://techiescamp.com/courses/kubernetes-learning-course/
 https://roadmap.sh/devops
 
 https://www.gitkraken.com/reports/devops-report-2020#build
+
+https://github.com/sdmg15/Best-websites-a-programmer-should-visit#for-those-who-want-to-start-a-small-project-but-cant-find-the-ideas
+
+
 
 https://jestjs.io/
 
