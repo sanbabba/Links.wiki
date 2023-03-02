@@ -1,9 +1,11 @@
 LinkedIn Learning: https://github.com/orgs/LinkedInLearning/repositories
 
 Python 3 in 1 : http://coodict.github.io/python3-in-one-pic/
+
 https://media.licdn.com/dms/image/C4E22AQGTUoL0rybItA/feedshare-shrink_2048_1536/0/1677660032895?e=1680739200&v=beta&t=Sh36dGSL_VPApSkPKRtlXJPAdgaUk6Dpr-RqJXKGng0
 
 https://roadmap.sh/python
+
 https://techiescamp.com/courses/kubernetes-learning-course/
 
 
