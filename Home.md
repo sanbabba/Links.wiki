@@ -1,3 +1,9 @@
+https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/
+![image](https://user-images.githubusercontent.com/6567692/222984995-6928e5b4-655c-4e2d-b622-b8227c93efa9.png)
+
+
+https://www.youtube.com/@DevOpsJourney
+
 https://github.com/bregman-arie/devops-exercises
 
 https://github.com/ramanagali/Interview_Guide
