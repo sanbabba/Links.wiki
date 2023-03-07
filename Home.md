@@ -1,3 +1,7 @@
+https://www.youtube.com/watch?v=H4YIKwAQMKk AntonPutra
+
+https://www.youtube.com/@sudheerdevops280
+
 https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/
 ![image](https://user-images.githubusercontent.com/6567692/222984995-6928e5b4-655c-4e2d-b622-b8227c93efa9.png)
 
